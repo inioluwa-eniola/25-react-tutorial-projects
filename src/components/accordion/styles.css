@@ -1,0 +1,55 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.accordion {
+    width: 500px;
+}
+
+.wrapper {
+    width: 500px;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    gap: 1.5rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper button {
+    padding: 10px 20px;
+    background-color: #0e32d1;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+}
+
+.item {
+    margin-bottom: 10px;
+    padding: 10px 20px;
+    background-color: #0e32d1;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    cursor: pointer;
+    color: #FFFFFF;
+}
+
+.plus-icon {
+    font-size: 1.25rem;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.content {
+    color: #FFFFFF;
+    font-size: 1rem;
+    height: auto;
+}
